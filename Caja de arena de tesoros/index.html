@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caja de Arena de Tesoros</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-container">
+    <header class="top-panel">
+      <div>
+        <h1>Caja de Arena de Tesoros</h1>
+        <p class="subtitle">
+          Quita arena por filas y columnas. Solo al cruzarlas descubrirás lo oculto.
+        </p>
+      </div>
+
+      <section class="stats">
+        <div class="stat-card">
+          <span class="stat-label">Columnas restantes</span>
+          <span id="vertical-count" class="stat-value">6</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Filas restantes</span>
+          <span id="horizontal-count" class="stat-value">6</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Tesoros encontrados</span>
+          <span id="treasures-found" class="stat-value">0</span>
+        </div>
+      </section>
+    </header>
+
+    <section class="legend-panel">
+      <div class="legend-item">
+        <span class="legend-color treasure"></span>
+        <span>Tesoro</span>
+      </div>
+      <div class="legend-item">
+        <span class="legend-color rock"></span>
+        <span>Piedra</span>
+      </div>
+      <div class="legend-item">
+        <span class="legend-color sand"></span>
+        <span>Arena cubierta</span>
+      </div>
+    </section>
+
+    <section class="controls-panel">
+      <div class="control-group">
+        <h2>Excavar columnas</h2>
+        <div id="column-buttons" class="button-grid"></div>
+      </div>
+
+      <div class="control-group">
+        <h2>Excavar filas</h2>
+        <div id="row-buttons" class="button-grid"></div>
+      </div>
+    </section>
+
+    <section class="board-panel">
+      <div class="axis-row top-axis">
+        <div class="corner-cell"></div>
+        <div id="column-labels" class="axis-labels"></div>
+      </div>
+
+      <div class="board-wrapper">
+        <div id="row-labels" class="row-labels"></div>
+        <div id="board" class="board"></div>
+      </div>
+    </section>
+
+    <section class="bottom-panel">
+      <div id="message" class="message-box">
+        Elige filas y columnas para quitar la arena.
+      </div>
+
+      <button id="restart-btn" class="restart-btn">Nueva partida</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

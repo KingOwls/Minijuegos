@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Breakout Clásico</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-wrapper">
+    <header class="top-panel">
+      <div>
+        <h1>Breakout Clásico</h1>
+        <p class="subtitle">Rompe todos los ladrillos y evita que la pelota caiga.</p>
+      </div>
+
+      <section class="hud">
+        <div class="hud-box">
+          <span class="hud-label">Puntaje</span>
+          <span id="score">0</span>
+        </div>
+        <div class="hud-box">
+          <span class="hud-label">Vidas</span>
+          <span id="lives">3</span>
+        </div>
+      </section>
+    </header>
+
+    <section class="game-panel">
+      <canvas id="gameCanvas" width="900" height="600"></canvas>
+
+      <div class="controls-panel">
+        <p><strong>Controles:</strong> mueve la paleta con <kbd>←</kbd> y <kbd>→</kbd></p>
+        <button id="restartBtn" class="btn">Reiniciar partida</button>
+      </div>
+
+      <div id="message" class="message-box">
+        Presiona una flecha para comenzar.
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

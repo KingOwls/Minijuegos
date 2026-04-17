@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tres en Raya</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-container">
+    <header class="top-panel">
+      <div>
+        <h1>Tres en Raya</h1>
+        <p class="subtitle">
+          Juega entre dos personas o enfréntate a la IA.
+        </p>
+      </div>
+
+      <section class="stats">
+        <div class="stat-card">
+          <span class="stat-label">Modo</span>
+          <span id="mode-label" class="stat-value">Jugador vs Jugador</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Turno</span>
+          <span id="turn-label" class="stat-value">X</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Estado</span>
+          <span id="state-label" class="stat-value">Activo</span>
+        </div>
+      </section>
+    </header>
+
+    <section class="mode-panel">
+      <button id="pvp-btn" class="mode-btn active">Jugador vs Jugador</button>
+      <button id="ai-btn" class="mode-btn">Jugador vs IA</button>
+    </section>
+
+    <section class="message-panel">
+      <div id="message-box" class="message-box">
+        Elige un modo y comienza la partida.
+      </div>
+    </section>
+
+    <section class="board-panel">
+      <div id="board" class="board">
+        <button class="cell" data-index="0"></button>
+        <button class="cell" data-index="1"></button>
+        <button class="cell" data-index="2"></button>
+        <button class="cell" data-index="3"></button>
+        <button class="cell" data-index="4"></button>
+        <button class="cell" data-index="5"></button>
+        <button class="cell" data-index="6"></button>
+        <button class="cell" data-index="7"></button>
+        <button class="cell" data-index="8"></button>
+      </div>
+    </section>
+
+    <section class="score-panel">
+      <div class="score-card">
+        <span class="score-name" id="score-x-name">Jugador X</span>
+        <span class="score-value" id="score-x">0</span>
+      </div>
+      <div class="score-card">
+        <span class="score-name">Empates</span>
+        <span class="score-value" id="score-draw">0</span>
+      </div>
+      <div class="score-card">
+        <span class="score-name" id="score-o-name">Jugador O</span>
+        <span class="score-value" id="score-o">0</span>
+      </div>
+    </section>
+
+    <section class="controls-panel">
+      <button id="restart-round-btn" class="main-btn">Reiniciar ronda</button>
+      <button id="reset-all-btn" class="secondary-btn">Reiniciar marcador</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

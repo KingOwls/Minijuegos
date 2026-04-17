@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake 8x8</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-container">
+    <header class="top-panel">
+      <div>
+        <h1>Snake</h1>
+        <p class="subtitle">
+          Come la fruta, crece y evita chocar.
+        </p>
+      </div>
+
+      <section class="stats">
+        <div class="stat-card">
+          <span class="stat-label">Puntaje</span>
+          <span id="score" class="stat-value">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Mejor marca</span>
+          <span id="best-score" class="stat-value">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Estado</span>
+          <span id="state" class="stat-value">Listo</span>
+        </div>
+      </section>
+    </header>
+
+    <section class="message-panel">
+      <div id="message-box" class="message-box">
+        Pulsa "Iniciar partida" y usa las flechas para mover la serpiente.
+      </div>
+    </section>
+
+    <section class="game-panel">
+      <div id="board" class="board"></div>
+    </section>
+
+    <section class="controls-panel">
+      <button id="start-btn" class="main-btn">Iniciar partida</button>
+      <button id="restart-btn" class="secondary-btn">Reiniciar</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+:root {
+  --bg-1: #edf4ff;
+  --bg-2: #d7e7ff;
+  --panel: #ffffff;
+  --line: #c6d7f2;
+  --text: #243447;
+  --soft-text: #627488;
+  --accent: #4d8ef7;
+  --accent-dark: #2f6fd7;
+  --x-color: #d9534f;
+  --o-color: #3cb371;
+  --win: #f0fff4;
+  --shadow: rgba(36, 52, 71, 0.12);
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+  padding: 20px;
+}
+
+.game-container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.top-panel,
+.mode-panel,
+.message-panel,
+.board-panel,
+.score-panel,
+.controls-panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 10px 24px var(--shadow);
+}
+
+.top-panel {
+  padding: 22px;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+}
+
+.top-panel h1 {
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin-top: 6px;
+  color: var(--soft-text);
+}
+
+.stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  min-width: 130px;
+  background: #f8fbff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 16px;
+  text-align: center;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--soft-text);
+  margin-bottom: 6px;
+}
+
+.stat-value {
+  font-size: 1.05rem;
+  font-weight: bold;
+}
+
+.mode-panel {
+  padding: 14px;
+  margin-bottom: 18px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.mode-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-weight: bold;
+  background: #eef4ff;
+  color: var(--text);
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.mode-btn:hover {
+  transform: translateY(-2px);
+}
+
+.mode-btn.active {
+  background: var(--accent);
+  color: white;
+}
+
+.message-panel {
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.message-box {
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+}
+
+.board-panel {
+  padding: 22px;
+  margin-bottom: 18px;
+}
+
+.board {
+  width: min(100%, 420px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.cell {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: none;
+  border-radius: 18px;
+  background: #f8fbff;
+  border: 2px solid var(--line);
+  font-size: 3.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.cell:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.cell:disabled {
+  cursor: not-allowed;
+}
+
+.cell.x {
+  color: var(--x-color);
+}
+
+.cell.o {
+  color: var(--o-color);
+}
+
+.cell.winner {
+  background: var(--win);
+  box-shadow: 0 0 0 3px rgba(60, 179, 113, 0.15);
+}
+
+.score-panel {
+  padding: 18px;
+  margin-bottom: 18px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.score-card {
+  background: #f8fbff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px;
+  text-align: center;
+}
+
+.score-name {
+  display: block;
+  color: var(--soft-text);
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.score-value {
+  font-size: 1.7rem;
+  font-weight: bold;
+}
+
+.controls-panel {
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.main-btn,
+.secondary-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, opacity 0.15s ease;
+}
+
+.main-btn:hover,
+.secondary-btn:hover {
+  transform: translateY(-2px);
+}
+
+.main-btn {
+  background: var(--accent);
+  color: white;
+}
+
+.main-btn:hover {
+  background: var(--accent-dark);
+}
+
+.secondary-btn {
+  background: #eef4ff;
+  color: var(--text);
+}
+
+@media (max-width: 860px) {
+  .top-panel {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .score-panel {
+    grid-template-columns: 1fr;
+  }
+}

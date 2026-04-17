@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>21 Clásico</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-container">
+    <header class="top-bar">
+      <div>
+        <h1>21 Clásico</h1>
+        <p class="subtitle">Jugador vs banca</p>
+      </div>
+
+      <section class="scoreboard">
+        <div class="score-item">
+          <span class="score-label">Victorias</span>
+          <span id="wins" class="score-value">0</span>
+        </div>
+        <div class="score-item">
+          <span class="score-label">Derrotas</span>
+          <span id="losses" class="score-value">0</span>
+        </div>
+        <div class="score-item">
+          <span class="score-label">Empates</span>
+          <span id="draws" class="score-value">0</span>
+        </div>
+      </section>
+    </header>
+
+    <section class="table">
+
+      <div class="table-section dealer-section">
+        <div class="section-header">
+          <h2>Banca</h2>
+          <span id="dealer-score" class="score-chip">Puntos: ?</span>
+        </div>
+        <div id="dealer-hand" class="cards-area"></div>
+      </div>
+
+      <div class="center-panel">
+        <div id="status-message" class="status-message">
+          Presiona “Nueva ronda” para comenzar.
+        </div>
+
+        <div class="controls">
+          <button id="new-game-btn" class="btn btn-primary">Nueva ronda</button>
+          <button id="hit-btn" class="btn btn-secondary" disabled>Pedir</button>
+          <button id="stand-btn" class="btn btn-secondary" disabled>Plantarse</button>
+        </div>
+
+        <div class="legend">
+          <p><strong>Objetivo:</strong> acercarte a 21 sin pasarte.</p>
+        </div>
+      </div>
+
+      <div class="table-section player-section">
+        <div class="section-header">
+          <h2>Jugador</h2>
+          <span id="player-score" class="score-chip">Puntos: 0</span>
+        </div>
+        <div id="player-hand" class="cards-area"></div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

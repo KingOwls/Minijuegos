@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego de Pociones</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-container">
+    <header class="top-panel">
+      <div>
+        <h1>Juego de Pociones</h1>
+        <p class="subtitle">
+          Observa la receta, memoriza el orden y repítelo correctamente.
+        </p>
+      </div>
+
+      <section class="stats">
+        <div class="stat-card">
+          <span class="stat-label">Ronda</span>
+          <span id="round-value" class="stat-value">1</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Longitud</span>
+          <span id="length-value" class="stat-value">3</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Mayor racha</span>
+          <span id="best-streak-value" class="stat-value">0</span>
+        </div>
+      </section>
+    </header>
+
+    <section class="game-panel">
+      <div id="message-box" class="message-box">
+        Pulsa "Iniciar partida" para comenzar.
+      </div>
+
+      <section class="cauldron-panel">
+        <div class="cauldron-area">
+          <div class="cauldron">🧪</div>
+          <div id="recipe-preview" class="recipe-preview">?</div>
+        </div>
+      </section>
+
+      <section class="ingredients-panel">
+        <h2>Ingredientes</h2>
+        <div class="ingredients-grid">
+          <button class="ingredient-btn" data-key="herb">
+            <span class="ingredient-icon">🌿</span>
+            <span class="ingredient-name">Hierba</span>
+          </button>
+
+          <button class="ingredient-btn" data-key="mushroom">
+            <span class="ingredient-icon">🍄</span>
+            <span class="ingredient-name">Hongo</span>
+          </button>
+
+          <button class="ingredient-btn" data-key="crystal">
+            <span class="ingredient-icon">💎</span>
+            <span class="ingredient-name">Cristal</span>
+          </button>
+
+          <button class="ingredient-btn" data-key="flower">
+            <span class="ingredient-icon">🌸</span>
+            <span class="ingredient-name">Flor</span>
+          </button>
+
+          <button class="ingredient-btn" data-key="ember">
+            <span class="ingredient-icon">🔥</span>
+            <span class="ingredient-name">Brasa</span>
+          </button>
+
+          <button class="ingredient-btn" data-key="essence">
+            <span class="ingredient-icon">💧</span>
+            <span class="ingredient-name">Esencia</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="controls-panel">
+        <button id="start-btn" class="main-btn">Iniciar partida</button>
+        <button id="restart-btn" class="secondary-btn">Reiniciar</button>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

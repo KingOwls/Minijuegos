@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Objeto Oculto - 6 Vasos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-container">
+    <header class="top-panel">
+      <div>
+        <h1>Objeto Oculto</h1>
+        <p class="subtitle">
+          Sigue el objeto mientras los vasos se cruzan y se mezclan.
+        </p>
+      </div>
+
+      <section class="stats">
+        <div class="stat-card">
+          <span class="stat-label">Ronda</span>
+          <span id="round-count" class="stat-value">1</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Aciertos</span>
+          <span id="wins-count" class="stat-value">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Fallos</span>
+          <span id="losses-count" class="stat-value">0</span>
+        </div>
+      </section>
+    </header>
+
+    <section class="game-panel">
+      <div class="message-box" id="message-box">
+        Observa dónde está el objeto.
+      </div>
+
+      <div class="stage">
+        <div class="slot-grid-labels">
+          <span>1</span>
+          <span>2</span>
+          <span>3</span>
+          <span>4</span>
+          <span>5</span>
+          <span>6</span>
+        </div>
+
+        <div class="play-area" id="play-area">
+          <div class="cup-wrap" id="cup-wrap-0">
+            <div class="hidden-object" id="object-0"></div>
+            <button class="cup-btn" data-cup="0" aria-label="Elegir vaso 1">
+              <div class="cup">
+                <div class="cup-top"></div>
+                <div class="cup-body"></div>
+              </div>
+            </button>
+          </div>
+
+          <div class="cup-wrap" id="cup-wrap-1">
+            <div class="hidden-object" id="object-1"></div>
+            <button class="cup-btn" data-cup="1" aria-label="Elegir vaso 2">
+              <div class="cup">
+                <div class="cup-top"></div>
+                <div class="cup-body"></div>
+              </div>
+            </button>
+          </div>
+
+          <div class="cup-wrap" id="cup-wrap-2">
+            <div class="hidden-object" id="object-2"></div>
+            <button class="cup-btn" data-cup="2" aria-label="Elegir vaso 3">
+              <div class="cup">
+                <div class="cup-top"></div>
+                <div class="cup-body"></div>
+              </div>
+            </button>
+          </div>
+
+          <div class="cup-wrap" id="cup-wrap-3">
+            <div class="hidden-object" id="object-3"></div>
+            <button class="cup-btn" data-cup="3" aria-label="Elegir vaso 4">
+              <div class="cup">
+                <div class="cup-top"></div>
+                <div class="cup-body"></div>
+              </div>
+            </button>
+          </div>
+
+          <div class="cup-wrap" id="cup-wrap-4">
+            <div class="hidden-object" id="object-4"></div>
+            <button class="cup-btn" data-cup="4" aria-label="Elegir vaso 5">
+              <div class="cup">
+                <div class="cup-top"></div>
+                <div class="cup-body"></div>
+              </div>
+            </button>
+          </div>
+
+          <div class="cup-wrap" id="cup-wrap-5">
+            <div class="hidden-object" id="object-5"></div>
+            <button class="cup-btn" data-cup="5" aria-label="Elegir vaso 6">
+              <div class="cup">
+                <div class="cup-top"></div>
+                <div class="cup-body"></div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="new-round-btn" class="main-btn">Nueva ronda</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frutas y Panal - 2 Jugadores</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-container">
+    <header class="top-panel">
+      <div>
+        <h1>Frutas y Panal</h1>
+        <p class="subtitle">
+          Dos jugadores se turnan. Quien tome la fruta que llega al panal, pierde.
+        </p>
+      </div>
+
+      <section class="stats">
+        <div class="stat-card">
+          <span class="stat-label">Frutas actuales</span>
+          <span id="fruit-count" class="stat-value">0</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Turno</span>
+          <span id="turn-player" class="stat-value">Jugador 1</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Estado</span>
+          <span id="game-state" class="stat-value">Activo</span>
+        </div>
+      </section>
+    </header>
+
+    <section class="players-panel">
+      <div id="player-1-card" class="player-card active-player">
+        <span class="player-name">Jugador 1</span>
+        <span class="player-score-label">Victorias</span>
+        <span id="player-1-wins" class="player-score">0</span>
+      </div>
+
+      <div id="player-2-card" class="player-card">
+        <span class="player-name">Jugador 2</span>
+        <span class="player-score-label">Victorias</span>
+        <span id="player-2-wins" class="player-score">0</span>
+      </div>
+    </section>
+
+    <section class="game-panel">
+      <div id="message-box" class="message-box">
+        Turno del Jugador 1. Pulsa "Girar dado".
+      </div>
+
+      <section class="board-panel">
+        <div class="progress-header">
+          <span>Frutas acumuladas</span>
+          <span>Panal peligroso</span>
+        </div>
+
+        <div class="track" id="track"></div>
+      </section>
+
+      <section class="dice-panel">
+        <h2>Dado de frutas</h2>
+
+        <div class="dice-machine">
+          <div class="dice-window">
+            <span id="dice-value" class="dice-value">?</span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="roll-btn" class="main-btn">Girar dado</button>
+          <button id="stop-btn" class="secondary-btn" disabled>Detener</button>
+          <button id="restart-btn" class="secondary-btn">Reiniciar partida</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

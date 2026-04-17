@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel de Descifrado</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-header">
+      <div>
+        <h1>Panel de Descifrado</h1>
+        <p class="subtitle">Descifra el código correcto antes de agotar los intentos.</p>
+      </div>
+
+      <div class="top-stats">
+        <div class="status-panel">
+          <span class="status-label">Intentos usados</span>
+          <span id="attempt-count" class="status-value">0</span>
+        </div>
+
+        <div class="status-panel">
+          <span class="status-label">Máximo</span>
+          <span id="max-attempts" class="status-value">8</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="machine-panel">
+      <div class="instructions">
+        <p>
+          Selecciona un símbolo para cada ranura y pulsa <strong>Scan</strong>.
+          Verde = símbolo correcto y bien ubicado. Amarillo = símbolo correcto en lugar incorrecto.
+          Rojo = símbolo ausente en el código.
+        </p>
+      </div>
+
+      <section class="current-panel">
+        <div class="current-left">
+          <h2>Combinación actual</h2>
+
+          <div id="guess-column" class="guess-column">
+            <button class="guess-slot" data-index="0" aria-label="Ranura 1">?</button>
+            <button class="guess-slot" data-index="1" aria-label="Ranura 2">?</button>
+            <button class="guess-slot" data-index="2" aria-label="Ranura 3">?</button>
+            <button class="guess-slot" data-index="3" aria-label="Ranura 4">?</button>
+          </div>
+
+          <div class="controls vertical-controls">
+            <button id="scan-btn" class="btn btn-primary">Scan</button>
+            <button id="clear-btn" class="btn btn-secondary">Limpiar</button>
+            <button id="new-game-btn" class="btn btn-secondary">Nuevo código</button>
+          </div>
+        </div>
+
+        <div class="current-right">
+          <h2>Intentos</h2>
+          <div id="history-list" class="history-list"></div>
+        </div>
+      </section>
+
+      <section class="message-panel">
+        <div id="message-box" class="message-box">
+          Selecciona una ranura y luego un símbolo.
+        </div>
+      </section>
+
+      <section class="selector-panel">
+        <h2>Símbolos</h2>
+        <div id="symbol-selector" class="symbol-selector"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
